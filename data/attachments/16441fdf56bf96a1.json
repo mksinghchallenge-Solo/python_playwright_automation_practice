@@ -1,0 +1,14 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "url": "http://127.0.0.1:46843/ping",
+  "elapsed_ms": 1.77,
+  "headers": {
+    "Server": "BaseHTTP/0.6 Python/3.11.18",
+    "Date": "Mon, 30 Nov 2026 12:52:53 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "16",
+    "X-Request-Id": "mock-request-id"
+  },
+  "body": ""
+}
