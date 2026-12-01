@@ -1,0 +1,5 @@
+2026-12-01 20:24:14 | INFO     | cocacola.Fixtures        | ==== TEST START | tests/api/negative/test_login_negative_api.py::TestLoginNegative::test_large_payload | layer=api ====
+2026-12-01 20:24:14 | INFO     | cocacola.AuthClient      | API REQUEST  | POST http://127.0.0.1:8765/api/auth/login
+2026-12-01 20:24:14 | INFO     | cocacola.AuthClient      | API RESPONSE | POST http://127.0.0.1:8765/api/auth/login -> 401 (3.11 ms) | Response time: 3 ms
+2026-12-01 20:24:14 | WARNING  | cocacola.AuthClient      | API ERROR BODY | {'error': 'invalid credentials'}
+2026-12-01 20:24:14 | INFO     | cocacola.Fixtures        | ==== TEST END   | test_large_payload | PASSED ====

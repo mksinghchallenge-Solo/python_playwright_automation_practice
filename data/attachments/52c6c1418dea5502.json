@@ -1,0 +1,16 @@
+{
+  "status_code": 409,
+  "reason": "Conflict",
+  "url": "https://httpbin.org/status/409",
+  "elapsed_ms": 35.36,
+  "headers": {
+    "access-control-allow-credentials": "*****",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Retry-After, RateLimit, RateLimit-Policy, WWW-Authenticate",
+    "content-length": "0",
+    "content-type": "text/html; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "date": "Tue, 01 Dec 2026 20:24:14 GMT"
+  },
+  "body": ""
+}

@@ -1,0 +1,29 @@
+2026-12-01 20:21:19 | INFO     | cocacola.Fixtures        | ==== TEST START | tests/e2e/full_flows/test_full_profile_flow.py::TestFullProfileFlow::test_full_flow[chromium] | layer=e2e ====
+2026-12-01 20:21:19 | INFO     | cocacola.UserClient      | API REQUEST  | POST http://127.0.0.1:8765/api/users
+2026-12-01 20:21:19 | INFO     | cocacola.UserClient      | API RESPONSE | POST http://127.0.0.1:8765/api/users -> 201 (9.07 ms) | Response time: 9 ms
+2026-12-01 20:21:19 | INFO     | cocacola.ApiFixtures     | Created API test user autotest_api_20261201_202119_80e56ca6@example.com (id=usr_6166f976)
+2026-12-01 20:21:19 | INFO     | cocacola.E2eFixtures     | E2E actors ready for autotest_api_20261201_202119_80e56ca6@example.com
+2026-12-01 20:21:19 | INFO     | cocacola.AuthClient      | API REQUEST  | POST http://127.0.0.1:8765/api/auth/login
+2026-12-01 20:21:19 | INFO     | cocacola.AuthClient      | API RESPONSE | POST http://127.0.0.1:8765/api/auth/login -> 200 (3.8 ms) | Response time: 4 ms
+2026-12-01 20:21:19 | INFO     | cocacola.TokenManager    | Obtained new access token (masked); expires_at=1796160079.4378805
+2026-12-01 20:21:19 | INFO     | cocacola.ProfileClient   | API REQUEST  | GET http://127.0.0.1:8765/api/users/me
+2026-12-01 20:21:19 | INFO     | cocacola.ProfileClient   | API RESPONSE | GET http://127.0.0.1:8765/api/users/me -> 200 (8.51 ms) | Response time: 9 ms
+2026-12-01 20:21:19 | INFO     | cocacola.LoginPage       | Navigating to http://127.0.0.1:8765/login
+2026-12-01 20:21:19 | INFO     | cocacola.CookieBanner    | Cookie banner displayed - accepting
+2026-12-01 20:21:19 | INFO     | cocacola.LoginPage       | Entering email: autotest_api_20261201_202119_80e56ca6@example.com
+2026-12-01 20:21:19 | INFO     | cocacola.LoginPage       | Entering password: *****
+2026-12-01 20:21:19 | INFO     | cocacola.LoginPage       | Clicking Sign in button
+2026-12-01 20:21:19 | INFO     | cocacola.ProfilePage     | Clicking Edit profile button
+2026-12-01 20:21:20 | INFO     | cocacola.EditProfilePage | Entering zip code: 99999
+2026-12-01 20:21:20 | INFO     | cocacola.EditProfilePage | Clicking Save changes button
+2026-12-01 20:21:20 | INFO     | cocacola.ProfileClient   | API REQUEST  | GET http://127.0.0.1:8765/api/users/me
+2026-12-01 20:21:20 | INFO     | cocacola.ProfileClient   | API RESPONSE | GET http://127.0.0.1:8765/api/users/me -> 200 (4.08 ms) | Response time: 4 ms
+2026-12-01 20:21:20 | INFO     | cocacola.ProfilePage     | Clicking Sign out link
+2026-12-01 20:21:20 | INFO     | cocacola.ProfilePage     | Navigating to http://127.0.0.1:8765/profile
+2026-12-01 20:21:20 | INFO     | cocacola.AuthClient      | API REQUEST  | POST http://127.0.0.1:8765/api/auth/login
+2026-12-01 20:21:20 | INFO     | cocacola.AuthClient      | API RESPONSE | POST http://127.0.0.1:8765/api/auth/login -> 200 (3.81 ms) | Response time: 4 ms
+2026-12-01 20:21:20 | INFO     | cocacola.TokenManager    | Obtained new access token (masked); expires_at=1796160080.706052
+2026-12-01 20:21:20 | INFO     | cocacola.UserClient      | API REQUEST  | DELETE http://127.0.0.1:8765/api/users/usr_6166f976
+2026-12-01 20:21:20 | INFO     | cocacola.UserClient      | API RESPONSE | DELETE http://127.0.0.1:8765/api/users/usr_6166f976 -> 204 (2.79 ms) | Response time: 3 ms
+2026-12-01 20:21:20 | INFO     | cocacola.ApiFixtures     | Cleanup delete user autotest_api_20261201_202119_80e56ca6@example.com -> 204
+2026-12-01 20:21:20 | INFO     | cocacola.Fixtures        | ==== TEST END   | test_full_flow[chromium] | PASSED ====
