@@ -1,0 +1,16 @@
+2026-12-07 12:37:18 | INFO     | cocacola.Fixtures        | ==== TEST START | tests/ui/profile/test_profile_ui.py::TestProfileUi::test_edit_profile[webkit] | layer=ui ====
+2026-12-07 12:37:18 | INFO     | cocacola.Fixtures        | Generated test user autotest_user_20261207_123718_c3492a88@example.com
+2026-12-07 12:37:18 | INFO     | cocacola.SignupPage      | Navigating to http://127.0.0.1:8765/signup
+2026-12-07 12:37:18 | INFO     | cocacola.CookieBanner    | Cookie banner displayed - accepting
+2026-12-07 12:37:18 | INFO     | cocacola.SignupPage      | Entering first name: Jose
+2026-12-07 12:37:18 | INFO     | cocacola.SignupPage      | Entering last name: Vance
+2026-12-07 12:37:18 | INFO     | cocacola.SignupPage      | Entering email: autotest_user_20261207_123718_c3492a88@example.com
+2026-12-07 12:37:18 | INFO     | cocacola.SignupPage      | Entering password: *****
+2026-12-07 12:37:18 | INFO     | cocacola.SignupPage      | Entering zip code: 88678
+2026-12-07 12:37:18 | INFO     | cocacola.SignupPage      | Clicking Create account button
+2026-12-07 12:37:19 | INFO     | cocacola.ProfilePage     | Clicking Edit profile button
+2026-12-07 12:37:19 | INFO     | cocacola.EditProfilePage | Entering first name: UpdWilliam
+2026-12-07 12:37:19 | INFO     | cocacola.EditProfilePage | Entering zip code: 44956
+2026-12-07 12:37:19 | INFO     | cocacola.EditProfilePage | Clicking Save changes button
+2026-12-07 12:37:19 | INFO     | cocacola.ProfilePage     | Screenshot saved: /home/runner/work/python_playwright_automation_practice/python_playwright_automation_practice/reports/2026-12-07/execution_12-36-51/ui/screenshots/test_profile_update_success__webkit__desktop__gw0__12-37-19-359951.png
+2026-12-07 12:37:19 | INFO     | cocacola.Fixtures        | ==== TEST END   | test_edit_profile[webkit] | PASSED ====
