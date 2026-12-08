@@ -1,0 +1,12 @@
+2026-12-08 13:54:27 | INFO     | cocacola.Fixtures        | ==== TEST START | tests/ui/auth/test_signup_ui.py::TestSignupUi::test_signup_success[firefox] | layer=ui ====
+2026-12-08 13:54:27 | INFO     | cocacola.Fixtures        | Generated test user autotest_user_20261208_135427_2f6ecdba@example.com
+2026-12-08 13:54:27 | INFO     | cocacola.SignupPage      | Navigating to http://127.0.0.1:8765/signup
+2026-12-08 13:54:27 | INFO     | cocacola.CookieBanner    | Cookie banner displayed - accepting
+2026-12-08 13:54:28 | INFO     | cocacola.SignupPage      | Entering first name: Michael
+2026-12-08 13:54:28 | INFO     | cocacola.SignupPage      | Entering last name: Massey
+2026-12-08 13:54:28 | INFO     | cocacola.SignupPage      | Entering email: autotest_user_20261208_135427_2f6ecdba@example.com
+2026-12-08 13:54:28 | INFO     | cocacola.SignupPage      | Entering password: *****
+2026-12-08 13:54:28 | INFO     | cocacola.SignupPage      | Entering zip code: 93167
+2026-12-08 13:54:28 | INFO     | cocacola.SignupPage      | Clicking Create account button
+2026-12-08 13:54:28 | INFO     | cocacola.ProfilePage     | Screenshot saved: /home/runner/work/python_playwright_automation_practice/python_playwright_automation_practice/reports/2026-12-08/execution_13-54-23/ui/screenshots/test_signup_success__firefox__desktop__gw1__13-54-28-587968.png
+2026-12-08 13:54:28 | INFO     | cocacola.Fixtures        | ==== TEST END   | test_signup_success[firefox] | PASSED ====

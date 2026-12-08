@@ -1,0 +1,22 @@
+{
+  "status_code": 422,
+  "reason": "Unprocessable Entity",
+  "url": "http://127.0.0.1:8765/api/users/me",
+  "elapsed_ms": 2.28,
+  "headers": {
+    "Server": "PracticeApp/1.0 Python/3.11.18",
+    "Date": "Tue, 08 Dec 2026 13:54:41 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "58",
+    "X-Request-Id": "3cc772d6343246db8f30f8dd15d27882",
+    "Cache-Control": "no-store",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY"
+  },
+  "body": {
+    "error": "unknown fields",
+    "fields": [
+      "favourite_drink"
+    ]
+  }
+}

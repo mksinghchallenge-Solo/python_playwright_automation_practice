@@ -1,6 +1,0 @@
-2026-12-07 12:36:57 | INFO     | cocacola.Fixtures        | ==== TEST START | tests/ui/navigation/test_navigation.py::TestNavigation::test_configured_pages_render[chromium] | layer=ui ====
-2026-12-07 12:36:57 | INFO     | cocacola.CookieBanner    | Cookie banner displayed - accepting
-2026-12-07 12:36:59 | INFO     | cocacola.CookieBanner    | Cookie banner not displayed - nothing to do
-2026-12-07 12:37:00 | INFO     | cocacola.CookieBanner    | Cookie banner not displayed - nothing to do
-2026-12-07 12:37:02 | INFO     | cocacola.CookieBanner    | Cookie banner not displayed - nothing to do
-2026-12-07 12:37:02 | INFO     | cocacola.Fixtures        | ==== TEST END   | test_configured_pages_render[chromium] | PASSED ====
