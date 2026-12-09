@@ -1,0 +1,5 @@
+2026-12-09 15:56:41 | INFO     | cocacola.Fixtures            | gw0 | test_status_codes[400] | ==== TEST START | tests/api/content/test_example_public_api.py::TestExamplePublicApi::test_status_codes[400] | layer=api ====
+2026-12-09 15:56:41 | INFO     | cocacola.ExampleClient       | gw0 | test_status_codes[400] | API REQUEST  | GET https://httpbin.org/status/400
+2026-12-09 15:56:41 | INFO     | cocacola.ExampleClient       | gw0 | test_status_codes[400] | API RESPONSE | GET https://httpbin.org/status/400 -> 400 (7.28 ms) | Response time: 7 ms
+2026-12-09 15:56:41 | WARNING  | cocacola.ExampleClient       | gw0 | test_status_codes[400] | API ERROR BODY | 
+2026-12-09 15:56:41 | INFO     | cocacola.Fixtures            | gw0 | test_status_codes[400] | ==== TEST END   | test_status_codes[400] | PASSED ====

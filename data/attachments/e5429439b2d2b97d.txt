@@ -1,0 +1,16 @@
+2026-12-09 15:54:25 | INFO     | cocacola.Fixtures            | gw0 | test_edit_profile[firefox] | ==== TEST START | tests/ui/profile/test_profile_ui.py::TestProfileUi::test_edit_profile[firefox] | layer=ui ====
+2026-12-09 15:54:25 | INFO     | cocacola.Fixtures            | gw0 | test_edit_profile[firefox] | Generated test user autotest_user_20261209_155425_a97a0b89@example.com
+2026-12-09 15:54:25 | INFO     | cocacola.SignupPage          | gw0 | test_edit_profile[firefox] | Navigating to http://127.0.0.1:8765/signup
+2026-12-09 15:54:25 | INFO     | cocacola.CookieBanner        | gw0 | test_edit_profile[firefox] | Cookie banner displayed - accepting
+2026-12-09 15:54:25 | INFO     | cocacola.SignupPage          | gw0 | test_edit_profile[firefox] | Entering first name: Gail
+2026-12-09 15:54:25 | INFO     | cocacola.SignupPage          | gw0 | test_edit_profile[firefox] | Entering last name: Torres
+2026-12-09 15:54:25 | INFO     | cocacola.SignupPage          | gw0 | test_edit_profile[firefox] | Entering email: autotest_user_20261209_155425_a97a0b89@example.com
+2026-12-09 15:54:25 | INFO     | cocacola.SignupPage          | gw0 | test_edit_profile[firefox] | Entering password: *****
+2026-12-09 15:54:25 | INFO     | cocacola.SignupPage          | gw0 | test_edit_profile[firefox] | Entering zip code: 85997
+2026-12-09 15:54:25 | INFO     | cocacola.SignupPage          | gw0 | test_edit_profile[firefox] | Clicking Create account button
+2026-12-09 15:54:25 | INFO     | cocacola.ProfilePage         | gw0 | test_edit_profile[firefox] | Clicking Edit profile button
+2026-12-09 15:54:25 | INFO     | cocacola.EditProfilePage     | gw0 | test_edit_profile[firefox] | Entering first name: UpdLindsey
+2026-12-09 15:54:25 | INFO     | cocacola.EditProfilePage     | gw0 | test_edit_profile[firefox] | Entering zip code: 15564
+2026-12-09 15:54:26 | INFO     | cocacola.EditProfilePage     | gw0 | test_edit_profile[firefox] | Clicking Save changes button
+2026-12-09 15:54:26 | INFO     | cocacola.ProfilePage         | gw0 | test_edit_profile[firefox] | Screenshot saved: /home/runner/work/python_playwright_automation_practice/python_playwright_automation_practice/reports/2026-12-09/execution_15-54-02/ui/screenshots/test_profile_update_success__firefox__desktop__gw0__15-54-26-123189.png
+2026-12-09 15:54:26 | INFO     | cocacola.Fixtures            | gw0 | test_edit_profile[firefox] | ==== TEST END   | test_edit_profile[firefox] | PASSED ====
