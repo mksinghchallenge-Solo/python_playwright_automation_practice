@@ -1,0 +1,24 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "url": "http://127.0.0.1:8765/api/users",
+  "elapsed_ms": 8.46,
+  "headers": {
+    "Server": "PracticeApp/1.0 Python/3.11.18",
+    "Date": "Thu, 10 Dec 2026 17:39:40 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "154",
+    "X-Request-Id": "467bf43a360d432e833a66d74629593c",
+    "Cache-Control": "no-store",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Location": "/api/users/usr_c04a2c1b"
+  },
+  "body": {
+    "id": "usr_c04a2c1b",
+    "zip_code": "92019",
+    "email": "autotest_api_20261210_173940_bf58f351@example.com",
+    "first_name": "Patrick",
+    "last_name": "Francis"
+  }
+}
