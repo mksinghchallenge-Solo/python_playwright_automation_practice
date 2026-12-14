@@ -1,0 +1,24 @@
+2026-12-14 18:25:55 | INFO     | cocacola.Fixtures        | ==== TEST START | tests/ui/auth/test_signup_ui.py::TestSignupUi::test_signup_duplicate_email[firefox] | layer=ui ====
+2026-12-14 18:25:56 | INFO     | cocacola.Fixtures        | Generated test user autotest_user_20261214_182556_c4cbc9ac@example.com
+2026-12-14 18:25:56 | INFO     | cocacola.SignupPage      | Navigating to http://127.0.0.1:8765/signup
+2026-12-14 18:25:56 | INFO     | cocacola.CookieBanner    | Cookie banner displayed - accepting
+2026-12-14 18:25:56 | INFO     | cocacola.SignupPage      | Entering first name: Alexis
+2026-12-14 18:25:56 | INFO     | cocacola.SignupPage      | Entering last name: Garcia
+2026-12-14 18:25:56 | INFO     | cocacola.SignupPage      | Entering email: autotest_user_20261214_182556_c4cbc9ac@example.com
+2026-12-14 18:25:56 | INFO     | cocacola.SignupPage      | Entering password: *****
+2026-12-14 18:25:56 | INFO     | cocacola.SignupPage      | Entering zip code: 03837
+2026-12-14 18:25:56 | INFO     | cocacola.SignupPage      | Clicking Create account button
+2026-12-14 18:25:56 | INFO     | cocacola.ProfilePage     | Clicking Sign out link
+2026-12-14 18:25:56 | INFO     | cocacola.SignupPage      | Navigating to http://127.0.0.1:8765/signup
+2026-12-14 18:25:59 | INFO     | cocacola.CookieBanner    | Cookie banner not displayed - nothing to do
+2026-12-14 18:25:59 | INFO     | cocacola.SignupPage      | Entering first name: Alexis
+2026-12-14 18:25:59 | INFO     | cocacola.SignupPage      | Entering last name: Garcia
+2026-12-14 18:25:59 | INFO     | cocacola.SignupPage      | Entering email: autotest_user_20261214_182556_c4cbc9ac@example.com
+2026-12-14 18:25:59 | INFO     | cocacola.SignupPage      | Entering password: *****
+2026-12-14 18:25:59 | INFO     | cocacola.SignupPage      | Entering zip code: 03837
+2026-12-14 18:25:59 | INFO     | cocacola.SignupPage      | Clicking Create account button
+2026-12-14 18:26:14 | ERROR    | cocacola.conftest        | TEST FAILED | tests/ui/auth/test_signup_ui.py::TestSignupUi::test_signup_duplicate_email[firefox] | E   - contentinfo: Practice application for the Coca-Cola automation framework. Not affiliated with The Coca-Cola Company.
+2026-12-14 18:26:14 | INFO     | cocacola.UiFixtures      | Screenshot saved: /home/runner/work/python_playwright_automation_practice/python_playwright_automation_practice/reports/2026-12-14/execution_18-25-51/ui/screenshots/test_signup_duplicate_email-firefox__firefox__desktop__failure__gw1__18-26-14-375919.png
+2026-12-14 18:26:14 | INFO     | cocacola.UiFixtures      | Trace saved: /home/runner/work/python_playwright_automation_practice/python_playwright_automation_practice/reports/2026-12-14/execution_18-25-51/ui/traces/test_signup_duplicate_email-firefox__firefox__desktop__gw1__18-26-14-407878.zip
+2026-12-14 18:26:14 | INFO     | cocacola.UiFixtures      | Video saved: /home/runner/work/python_playwright_automation_practice/python_playwright_automation_practice/reports/2026-12-14/execution_18-25-51/ui/videos/test_signup_duplicate_email-firefox__firefox__desktop__gw1__18-26-14-639507.webm
+2026-12-14 18:26:14 | INFO     | cocacola.Fixtures        | ==== TEST END   | test_signup_duplicate_email[firefox] | FAILED ====
