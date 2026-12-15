@@ -1,0 +1,8 @@
+2026-12-15 22:35:17 | INFO     | cocacola.Fixtures        | ==== TEST START | tests/api/auth/test_login_api.py::TestLoginApi::test_token_manager_force_refresh | layer=api ====
+2026-12-15 22:35:17 | INFO     | cocacola.AuthClient      | API REQUEST  | POST http://127.0.0.1:8765/api/auth/login
+2026-12-15 22:35:17 | INFO     | cocacola.AuthClient      | API RESPONSE | POST http://127.0.0.1:8765/api/auth/login -> 200 (1.8 ms) | Response time: 2 ms
+2026-12-15 22:35:17 | INFO     | cocacola.TokenManager    | Obtained new access token (masked); expires_at=1797377717.5872967
+2026-12-15 22:35:17 | INFO     | cocacola.AuthClient      | API REQUEST  | POST http://127.0.0.1:8765/api/auth/login
+2026-12-15 22:35:17 | INFO     | cocacola.AuthClient      | API RESPONSE | POST http://127.0.0.1:8765/api/auth/login -> 200 (1.27 ms) | Response time: 1 ms
+2026-12-15 22:35:17 | INFO     | cocacola.TokenManager    | Obtained new access token (masked); expires_at=1797377717.5897334
+2026-12-15 22:35:17 | INFO     | cocacola.Fixtures        | ==== TEST END   | test_token_manager_force_refresh | PASSED ====
