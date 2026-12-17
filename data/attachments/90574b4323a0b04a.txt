@@ -1,0 +1,7 @@
+2026-12-17 09:13:08 | INFO     | cocacola.Fixtures        | ==== TEST START | tests/api/content/test_example_public_api.py::TestExamplePublicApi::test_bearer_auth_required | layer=api ====
+2026-12-17 09:13:08 | INFO     | cocacola.ExampleClient   | API REQUEST  | GET https://httpbin.org/bearer
+2026-12-17 09:13:08 | INFO     | cocacola.ExampleClient   | API RESPONSE | GET https://httpbin.org/bearer -> 401 (66.74 ms) | Response time: 67 ms
+2026-12-17 09:13:08 | WARNING  | cocacola.ExampleClient   | API ERROR BODY | 
+2026-12-17 09:13:08 | INFO     | cocacola.ExampleClient   | API REQUEST  | GET https://httpbin.org/bearer
+2026-12-17 09:13:08 | INFO     | cocacola.ExampleClient   | API RESPONSE | GET https://httpbin.org/bearer -> 200 (66.88 ms) | Response time: 67 ms
+2026-12-17 09:13:08 | INFO     | cocacola.Fixtures        | ==== TEST END   | test_bearer_auth_required | PASSED ====
