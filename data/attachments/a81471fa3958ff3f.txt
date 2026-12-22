@@ -1,0 +1,22 @@
+2026-12-22 09:48:25 | INFO     | cocacola.Fixtures        | ==== TEST START | tests/e2e/api_to_ui/test_api_setup_ui_verify.py::TestApiSetupUiVerify::test_api_update_visible_in_ui[chromium] | layer=e2e ====
+2026-12-22 09:48:25 | INFO     | cocacola.UserClient      | API REQUEST  | POST http://127.0.0.1:8765/api/users
+2026-12-22 09:48:25 | INFO     | cocacola.UserClient      | API RESPONSE | POST http://127.0.0.1:8765/api/users -> 201 (2.23 ms) | Response time: 2 ms
+2026-12-22 09:48:25 | INFO     | cocacola.ApiFixtures     | Created API test user autotest_api_20261222_094825_cb077a97@example.com (id=usr_5e630fb4)
+2026-12-22 09:48:25 | INFO     | cocacola.E2eFixtures     | E2E actors ready for autotest_api_20261222_094825_cb077a97@example.com
+2026-12-22 09:48:25 | INFO     | cocacola.AuthClient      | API REQUEST  | POST http://127.0.0.1:8765/api/auth/login
+2026-12-22 09:48:25 | INFO     | cocacola.AuthClient      | API RESPONSE | POST http://127.0.0.1:8765/api/auth/login -> 200 (3.28 ms) | Response time: 3 ms
+2026-12-22 09:48:25 | INFO     | cocacola.TokenManager    | Obtained new access token (masked); expires_at=1797936505.157724
+2026-12-22 09:48:25 | INFO     | cocacola.ProfileClient   | API REQUEST  | PUT http://127.0.0.1:8765/api/users/me
+2026-12-22 09:48:25 | INFO     | cocacola.ProfileClient   | API RESPONSE | PUT http://127.0.0.1:8765/api/users/me -> 200 (3.59 ms) | Response time: 4 ms
+2026-12-22 09:48:25 | INFO     | cocacola.LoginPage       | Navigating to http://127.0.0.1:8765/login
+2026-12-22 09:48:25 | INFO     | cocacola.CookieBanner    | Cookie banner displayed - accepting
+2026-12-22 09:48:25 | INFO     | cocacola.LoginPage       | Entering email: autotest_api_20261222_094825_cb077a97@example.com
+2026-12-22 09:48:25 | INFO     | cocacola.LoginPage       | Entering password: *****
+2026-12-22 09:48:25 | INFO     | cocacola.LoginPage       | Clicking Sign in button
+2026-12-22 09:48:25 | INFO     | cocacola.AuthClient      | API REQUEST  | POST http://127.0.0.1:8765/api/auth/login
+2026-12-22 09:48:25 | INFO     | cocacola.AuthClient      | API RESPONSE | POST http://127.0.0.1:8765/api/auth/login -> 200 (2.43 ms) | Response time: 2 ms
+2026-12-22 09:48:25 | INFO     | cocacola.TokenManager    | Obtained new access token (masked); expires_at=1797936505.842655
+2026-12-22 09:48:25 | INFO     | cocacola.UserClient      | API REQUEST  | DELETE http://127.0.0.1:8765/api/users/usr_5e630fb4
+2026-12-22 09:48:25 | INFO     | cocacola.UserClient      | API RESPONSE | DELETE http://127.0.0.1:8765/api/users/usr_5e630fb4 -> 204 (2.22 ms) | Response time: 2 ms
+2026-12-22 09:48:25 | INFO     | cocacola.ApiFixtures     | Cleanup delete user autotest_api_20261222_094825_cb077a97@example.com -> 204
+2026-12-22 09:48:25 | INFO     | cocacola.Fixtures        | ==== TEST END   | test_api_update_visible_in_ui[chromium] | PASSED ====
