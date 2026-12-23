@@ -1,0 +1,12 @@
+2026-12-23 09:31:17 | INFO     | cocacola.Fixtures        | ==== TEST START | tests/ui/profile/test_profile_ui.py::TestProfileUi::test_view_profile[webkit] | layer=ui ====
+2026-12-23 09:31:17 | INFO     | cocacola.Fixtures        | Generated test user autotest_user_20261223_093117_a4c489e3@example.com
+2026-12-23 09:31:17 | INFO     | cocacola.SignupPage      | Navigating to http://127.0.0.1:8765/signup
+2026-12-23 09:31:17 | INFO     | cocacola.CookieBanner    | Cookie banner displayed - accepting
+2026-12-23 09:31:17 | INFO     | cocacola.SignupPage      | Entering first name: Sherri
+2026-12-23 09:31:17 | INFO     | cocacola.SignupPage      | Entering last name: Rios
+2026-12-23 09:31:17 | INFO     | cocacola.SignupPage      | Entering email: autotest_user_20261223_093117_a4c489e3@example.com
+2026-12-23 09:31:17 | INFO     | cocacola.SignupPage      | Entering password: *****
+2026-12-23 09:31:18 | INFO     | cocacola.SignupPage      | Entering zip code: 36543
+2026-12-23 09:31:18 | INFO     | cocacola.SignupPage      | Clicking Create account button
+2026-12-23 09:31:18 | INFO     | cocacola.ProfilePage     | Screenshot saved: /home/runner/work/python_playwright_automation_practice/python_playwright_automation_practice/reports/2026-12-23/execution_09-30-56/ui/screenshots/profile_view__webkit__desktop__gw0__09-31-18-170878.png
+2026-12-23 09:31:18 | INFO     | cocacola.Fixtures        | ==== TEST END   | test_view_profile[webkit] | PASSED ====
