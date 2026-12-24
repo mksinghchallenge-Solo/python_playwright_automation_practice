@@ -1,0 +1,22 @@
+{
+  "status_code": 422,
+  "reason": "Unprocessable Entity",
+  "url": "http://127.0.0.1:8765/api/auth/login",
+  "elapsed_ms": 1.6,
+  "headers": {
+    "Server": "PracticeApp/1.0 Python/3.11.18",
+    "Date": "Thu, 24 Dec 2026 09:47:19 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "51",
+    "X-Request-Id": "3f56ce27e79c4dc2a927ab2c19ca5500",
+    "Cache-Control": "no-store",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY"
+  },
+  "body": {
+    "error": "missing fields",
+    "fields": [
+      "password"
+    ]
+  }
+}
