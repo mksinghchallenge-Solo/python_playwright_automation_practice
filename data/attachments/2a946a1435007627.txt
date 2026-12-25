@@ -1,1 +1,0 @@
-Open with: playwright show-trace /home/runner/work/python_playwright_automation_practice/python_playwright_automation_practice/reports/2026-12-24/execution_09-47-10/ui/traces/test_signup_duplicate_email-firefox__firefox__desktop__gw1__09-47-37-375028.zip

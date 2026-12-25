@@ -1,0 +1,12 @@
+2026-12-25 09:50:47 | INFO     | cocacola.Fixtures            | gw0 | test_view_profile[firefox] | ==== TEST START | tests/ui/profile/test_profile_ui.py::TestProfileUi::test_view_profile[firefox] | layer=ui ====
+2026-12-25 09:50:47 | INFO     | cocacola.Fixtures            | gw0 | test_view_profile[firefox] | Generated test user autotest_user_20261225_095047_1470c360@example.com
+2026-12-25 09:50:47 | INFO     | cocacola.SignupPage          | gw0 | test_view_profile[firefox] | Navigating to http://127.0.0.1:8765/signup
+2026-12-25 09:50:48 | INFO     | cocacola.CookieBanner        | gw0 | test_view_profile[firefox] | Cookie banner displayed - accepting
+2026-12-25 09:50:48 | INFO     | cocacola.SignupPage          | gw0 | test_view_profile[firefox] | Entering first name: George
+2026-12-25 09:50:48 | INFO     | cocacola.SignupPage          | gw0 | test_view_profile[firefox] | Entering last name: Phelps
+2026-12-25 09:50:48 | INFO     | cocacola.SignupPage          | gw0 | test_view_profile[firefox] | Entering email: autotest_user_20261225_095047_1470c360@example.com
+2026-12-25 09:50:48 | INFO     | cocacola.SignupPage          | gw0 | test_view_profile[firefox] | Entering password: *****
+2026-12-25 09:50:48 | INFO     | cocacola.SignupPage          | gw0 | test_view_profile[firefox] | Entering zip code: 46232
+2026-12-25 09:50:48 | INFO     | cocacola.SignupPage          | gw0 | test_view_profile[firefox] | Clicking Create account button
+2026-12-25 09:50:48 | INFO     | cocacola.ProfilePage         | gw0 | test_view_profile[firefox] | Screenshot saved: /home/runner/work/python_playwright_automation_practice/python_playwright_automation_practice/reports/2026-12-25/execution_09-50-28/ui/screenshots/profile_view__firefox__desktop__gw0__09-50-48-506182.png
+2026-12-25 09:50:48 | INFO     | cocacola.Fixtures            | gw0 | test_view_profile[firefox] | ==== TEST END   | test_view_profile[firefox] | PASSED ====
